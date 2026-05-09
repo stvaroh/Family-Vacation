@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Tvaroh Family · Memorial Day 2025</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --forest-deep: #18301a;
+      --forest: #2d5431;
+      --forest-mid: #3e7244;
+      --forest-light: #5a9460;
+      --amber: #c8921a;
+      --amber-light: #e8b450;
+      --amber-pale: #f7e8c0;
+      --rust: #a84820;
+      --rust-light: #d46838;
+      --parchment: #f7f2e8;
+      --cream: #fdfaf4;
+      --white: #ffffff;
+      --text-dark: #1c1812;
+      --text-mid: #4a4438;
+      --text-light: #8a8070;
+      --text-lighter: #b8b0a0;
+      --card-shadow: 0 2px 16px rgba(30,20,10,0.10);
+      --border: rgba(30,20,10,0.09);
+      --tap: 48px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Lora', Georgia, serif;
+      background: var(--parchment);
+      color: var(--text-dark);
+      min-height: 100vh;
+      line-height: 1.65;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: hidden;
+    }
+
+    /* ── HEADER ── */
+    .site-header {
+      background: var(--forest-deep);
+      background-image:
+        radial-gradient(ellipse at 15% 60%, rgba(90,148,96,0.35) 0%, transparent 55%),
+        radial-gradient(ellipse at 85% 20%, rgba(200,146,26,0.18) 0%, transparent 50%),
+        radial-gradient(ellipse at 50% 100%, rgba(30,50,30,0.8) 0%, transparent 60%);
+      color: white;
+      padding: 2rem 1.25rem 1.75rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .site-header::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.018'%3E%3Cpath d='M40 0 L44 16 L40 8 L36 16 Z M0 40 L16 44 L8 40 L16 36 Z M80 40 L64 44 L72 40 L64 36 Z M40 80 L44 64 L40 72 L36 64 Z'/%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    .header-inner { max-width: 900px; margin: 0 auto; position: relative; }
+
+    .header-pretitle {
+      font-family: 'Courier Prime', monospace;
+      font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--amber-light); margin-bottom: 0.65rem;
+    }
+    .header-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.9rem, 7vw, 3.4rem);
+      font-weight: 900; color: white; line-height: 1.1; margin-bottom: 0.35rem;
+    }
+    .header-subtitle {
+      font-family: 'Lora', serif; font-size: 0.97rem; font-style: italic;
+      color: rgba(255,255,255,0.65); margin-bottom: 1.25rem;
+    }
+    .header-meta {
+      display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.1rem;
+    }
+    .meta-chip {
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 100px; padding: 0.28rem 0.75rem;
+      font-size: 0.78rem; color: rgba(255,255,255,0.88); font-family: 'Lora', serif;
+    }
+    .attendees { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.5rem; }
+    .attendee-chip {
+      background: rgba(200,146,26,0.22); border: 1px solid rgba(200,146,26,0.38);
+      color: var(--amber-light); border-radius: 100px; padding: 0.25rem 0.75rem;
+      font-size: 0.78rem; font-family: 'Courier Prime', monospace; letter-spacing: 0.04em;
+    }
+
+    /* ── PRINCIPLES ── */
+    .principles-toggle {
+      display: flex; align-items: center; justify-content: space-between;
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 10px; padding: 0.9rem 1.1rem;
+      cursor: pointer; width: 100%; color: white;
+      font-family: 'Lora', serif; font-size: 0.92rem; font-style: italic;
+      transition: background 0.2s; min-height: var(--tap);
+      -webkit-tap-highlight-color: transparent;
+    }
+    .principles-toggle:active { background: rgba(255,255,255,0.15); }
+    .principles-chevron { font-size: 0.75rem; transition: transform 0.25s; color: var(--amber-light); flex-shrink: 0; margin-left: 0.5rem; }
+    .principles-toggle.open .principles-chevron { transform: rotate(180deg); }
+    .principles-content { display: none; padding-top: 0.8rem; }
+    .principles-content.open { display: block; }
+    .principles-grid { display: grid; grid-template-columns: 1fr; gap: 0.5rem; }
+    .principle-item {
+      display: flex; align-items: flex-start; gap: 0.55rem;
+      background: rgba(255,255,255,0.06); border-radius: 8px;
+      padding: 0.6rem 0.85rem; font-size: 0.84rem; color: rgba(255,255,255,0.82);
+    }
+    .principle-dot {
+      width: 5px; height: 5px; border-radius: 50%; background: var(--amber-light);
+      flex-shrink: 0; margin-top: 0.5rem;
+    }
+
+    /* ── TAB NAV ── */
+    .tabs-container { max-width: 900px; margin: 0 auto; padding: 0 0.85rem; }
+    .tab-nav {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 0.4rem; padding: 1.1rem 0 0;
+    }
+    .tab-btn {
+      padding: 0.6rem 0.4rem;
+      border-radius: 9px 9px 0 0; border: none;
+      background: rgba(45,84,49,0.11); color: var(--text-mid);
+      font-family: 'Lora', serif; font-size: 0.8rem;
+      cursor: pointer; transition: all 0.18s; text-align: center;
+      min-height: 52px; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      -webkit-tap-highlight-color: transparent;
+      line-height: 1.2;
+    }
+    .tab-btn:active { background: rgba(45,84,49,0.28); }
+    .tab-btn.active { background: var(--forest); color: white; font-weight: 600; }
+    .tab-btn .tab-sub {
+      display: block; font-family: 'Courier Prime', monospace;
+      font-size: 0.6rem; letter-spacing: 0.1em; color: var(--amber);
+      margin-bottom: 0.15rem;
+    }
+    .tab-btn.active .tab-sub { color: rgba(255,255,255,0.6); }
+    /* Full-width last row item if odd number */
+    .tab-nav-bottom {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 0.4rem; padding-bottom: 0;
+    }
+
+    .tab-content {
+      background: var(--white); border-radius: 0 0 14px 14px;
+      box-shadow: var(--card-shadow); padding: 1.25rem 1rem;
+      min-height: 300px;
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* ── DAY HEADER ── */
+    .day-header {
+      display: flex; align-items: flex-start; gap: 1rem;
+      margin-bottom: 1.25rem; padding-bottom: 1.2rem;
+      border-bottom: 2px solid var(--parchment);
+    }
+    .day-badge {
+      background: var(--forest); color: white; border-radius: 12px;
+      padding: 0.5rem 0.7rem; text-align: center; flex-shrink: 0; min-width: 52px;
+    }
+    .day-badge .db-month {
+      font-family: 'Courier Prime', monospace; font-size: 0.58rem;
+      letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.55);
+    }
+    .day-badge .db-num {
+      font-family: 'Playfair Display', serif; font-size: 1.7rem;
+      font-weight: 900; line-height: 1; color: white;
+    }
+    .day-badge .db-day {
+      font-family: 'Courier Prime', monospace; font-size: 0.55rem;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--amber-light);
+    }
+    .day-title-block { flex: 1; }
+    .day-title {
+      font-family: 'Playfair Display', serif; font-size: 1.2rem;
+      font-weight: 700; color: var(--forest-deep); line-height: 1.2;
+    }
+    .day-theme { font-size: 0.83rem; color: var(--text-light); font-style: italic; margin-top: 0.2rem; }
+    .day-summary { font-size: 0.88rem; color: var(--text-mid); margin-top: 0.35rem; line-height: 1.6; }
+
+    /* ── ASSIGNMENTS ── */
+    .assignments-block {
+      background: var(--parchment); border-radius: 12px;
+      padding: 0.85rem 1rem; margin-bottom: 1.25rem;
+    }
+    .assignments-title {
+      font-family: 'Courier Prime', monospace; font-size: 0.65rem;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--text-light); margin-bottom: 0.55rem;
+    }
+    .assignments-list { display: flex; flex-direction: column; gap: 0.35rem; }
+    .assignment-item {
+      display: flex; align-items: center; gap: 0.4rem;
+      background: white; border: 1px solid var(--border);
+      border-radius: 8px; padding: 0.45rem 0.75rem; font-size: 0.82rem;
+      min-height: 40px;
+    }
+    .assignment-role { color: var(--text-light); font-size: 0.76rem; flex-shrink: 0; }
+    .assignment-owner { font-weight: 600; color: var(--forest); flex: 1; }
+    .assignment-sep { color: var(--text-lighter); font-size: 0.7rem; flex-shrink: 0; }
+
+    /* ── SCHEDULE BLOCKS ── */
+    .schedule-block { margin-bottom: 0.5rem; border: 1px solid var(--border); border-radius: 11px; overflow: hidden; }
+    .block-toggle {
+      display: flex; align-items: center; gap: 0.65rem;
+      padding: 0.9rem 0.85rem; cursor: pointer; background: white;
+      width: 100%; text-align: left; border: none; transition: background 0.15s;
+      min-height: var(--tap);
+      -webkit-tap-highlight-color: transparent;
+    }
+    .block-toggle:active { background: #f5f3ef; }
+    .block-toggle.open { background: #f9f7f3; }
+    .block-time {
+      font-family: 'Courier Prime', monospace; font-size: 0.74rem;
+      color: var(--amber); letter-spacing: 0.02em; min-width: 64px; flex-shrink: 0;
+    }
+    .block-label { flex: 1; font-family: 'Lora', serif; font-size: 0.9rem; font-weight: 600; color: var(--text-dark); line-height: 1.3; }
+    .block-chevron { color: var(--text-lighter); font-size: 0.72rem; transition: transform 0.2s; flex-shrink: 0; }
+    .block-toggle.open .block-chevron { transform: rotate(180deg); }
+    .block-content {
+      display: none; padding: 0 0.85rem 0.9rem; background: white;
+      border-top: 1px solid var(--parchment);
+    }
+    .block-content.open { display: block; }
+    .block-content ul { margin: 0.5rem 0 0; padding-left: 1.1rem; }
+    .block-content li { font-size: 0.87rem; color: var(--text-mid); margin-bottom: 0.3rem; line-height: 1.55; }
+
+    .subsec-title {
+      font-family: 'Courier Prime', monospace; font-size: 0.64rem;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--text-light); margin-top: 0.8rem; margin-bottom: 0.3rem;
+    }
+
+    /* ── ANNALEE NOTES ── */
+    .annalee-wrap { margin-top: 0.75rem; }
+    .annalee-toggle {
+      display: flex; align-items: center; gap: 0.4rem;
+      padding: 0.55rem 0.75rem;
+      background: #f0f7f0; border: 1px solid #c4dfc4; border-radius: 7px 7px 0 0;
+      cursor: pointer; font-size: 0.8rem; color: #3a6b3a;
+      font-family: 'Lora', serif; font-style: italic;
+      width: 100%; text-align: left; transition: background 0.15s;
+      min-height: var(--tap);
+      -webkit-tap-highlight-color: transparent;
+    }
+    .annalee-toggle.collapsed { border-radius: 7px; }
+    .annalee-toggle:active { background: #e2f0e2; }
+    .annalee-chevron { margin-left: auto; font-size: 0.68rem; transition: transform 0.2s; color: #5a9b5a; flex-shrink: 0; }
+    .annalee-toggle.open .annalee-chevron { transform: rotate(180deg); }
+    .annalee-content {
+      display: none; background: #f5faf5;
+      border: 1px solid #c4dfc4; border-top: none;
+      border-radius: 0 0 7px 7px; padding: 0.65rem 0.85rem;
+    }
+    .annalee-content.open { display: block; }
+    .annalee-content ul { padding-left: 1.05rem; margin: 0; }
+    .annalee-content li { font-size: 0.83rem; color: #3a6b3a; margin-bottom: 0.3rem; line-height: 1.5; }
+
+    /* ── ACTIVITIES GRID ── */
+    .act-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-top: 0.5rem; }
+    .act-grid-3 { display: grid; grid-template-columns: 1fr; gap: 0.5rem; margin-top: 0.5rem; }
+    .act-group { background: var(--parchment); border-radius: 8px; padding: 0.6rem 0.8rem; }
+    .act-group-title {
+      font-family: 'Courier Prime', monospace; font-size: 0.63rem;
+      letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-light); margin-bottom: 0.3rem;
+    }
+    .act-group ul { padding-left: 1rem; margin: 0; }
+    .act-group li { font-size: 0.83rem; color: var(--text-mid); margin-bottom: 0.2rem; }
+
+    /* ── BADGES ── */
+    .badge-row { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.35rem; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      background: var(--amber-pale); border: 1px solid rgba(200,146,26,0.3);
+      color: #7a5010; border-radius: 6px; padding: 0.22rem 0.65rem;
+      font-size: 0.76rem; font-family: 'Courier Prime', monospace;
+    }
+
+    /* ── SECTION HEADING ── */
+    .section-heading {
+      font-family: 'Playfair Display', serif; font-size: 1.15rem;
+      font-weight: 700; color: var(--forest-deep); margin-bottom: 0.85rem;
+    }
+
+    /* ── MEAL TABLE — mobile card layout ── */
+    .meal-cards { display: flex; flex-direction: column; gap: 0.6rem; }
+    .meal-card {
+      background: var(--parchment); border-radius: 11px;
+      padding: 0.85rem 1rem; border-left: 3px solid var(--forest);
+    }
+    .meal-card-day {
+      font-family: 'Playfair Display', serif; font-size: 0.95rem;
+      font-weight: 700; color: var(--forest); margin-bottom: 0.4rem;
+    }
+    .meal-card-rows { display: grid; grid-template-columns: auto 1fr; gap: 0.2rem 0.6rem; align-items: start; }
+    .meal-label {
+      font-family: 'Courier Prime', monospace; font-size: 0.62rem;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-light);
+      padding-top: 0.1rem; white-space: nowrap;
+    }
+    .meal-val { font-size: 0.84rem; color: var(--text-mid); }
+    .meal-val.na { color: var(--text-lighter); font-style: italic; }
+
+    /* ── GROCERY + PACKING ── */
+    .info-note {
+      background: #faf6ec; border-left: 3px solid var(--amber);
+      border-radius: 0 8px 8px 0; padding: 0.7rem 0.9rem;
+      font-size: 0.82rem; color: var(--text-mid); margin-bottom: 1.1rem; font-style: italic;
+      line-height: 1.6;
+    }
+    .list-section { margin-bottom: 1.4rem; }
+    .list-section-title {
+      font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700;
+      color: var(--forest); margin-bottom: 0.55rem; padding-bottom: 0.3rem;
+      border-bottom: 2px solid var(--parchment);
+      display: flex; align-items: center; gap: 0.4rem;
+    }
+    .list-section-title.rust-title { color: var(--rust); }
+    .list-grid { display: flex; flex-direction: column; gap: 0.25rem; }
+    .list-item {
+      display: flex; align-items: flex-start; gap: 0.5rem;
+      padding: 0.5rem 0.6rem; border-radius: 7px;
+      cursor: pointer; transition: background 0.15s;
+      background: white; border: 1px solid var(--border);
+      font-size: 0.88rem; color: var(--text-mid);
+      min-height: 44px; align-items: center;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .list-item:active { background: var(--parchment); }
+    .list-item input[type="checkbox"] {
+      flex-shrink: 0; width: 18px; height: 18px; cursor: pointer;
+      accent-color: var(--forest); margin-top: 0;
+    }
+    .list-item.checked { text-decoration: line-through; opacity: 0.5; }
+    .list-item.rust-check { border-left: 3px solid var(--rust-light); }
+    .list-item.checked.rust-check { border-left-color: #ccc; }
+
+    /* ── DIET TAGS ── */
+    .gf-tag {
+      font-size: 0.6rem; background: #e8f4e8; color: #3a6b3a;
+      border: 1px solid #c4dfc4; border-radius: 3px; padding: 0 3px;
+      font-family: 'Courier Prime', monospace; flex-shrink: 0;
+    }
+    .df-tag {
+      font-size: 0.6rem; background: #f3f0e8; color: #7a6020;
+      border: 1px solid #d4c07a; border-radius: 3px; padding: 0 3px;
+      font-family: 'Courier Prime', monospace; flex-shrink: 0;
+    }
+    .sf-tag {
+      font-size: 0.6rem; background: #f0e8f3; color: #6a2080;
+      border: 1px solid #c8a0d8; border-radius: 3px; padding: 0 3px;
+      font-family: 'Courier Prime', monospace; flex-shrink: 0;
+    }
+    .warn-tag {
+      font-size: 0.6rem; background: #fef0e0; color: #a04010;
+      border: 1px solid #e8c09a; border-radius: 3px; padding: 0 4px;
+      font-family: 'Courier Prime', monospace; flex-shrink: 0;
+    }
+
+    /* ── LOCATION ── */
+    .loc-gallery {
+      position: relative; border-radius: 12px; overflow: hidden;
+      background: #ddd; margin-bottom: 1.1rem; height: 220px;
+    }
+    .loc-gallery img {
+      position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+      object-fit: cover; opacity: 0; transition: opacity 0.4s; user-select: none;
+    }
+    .loc-gallery img.active { opacity: 1; }
+    .gallery-dots {
+      position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%);
+      display: flex; gap: 5px; z-index: 2;
+    }
+    .gallery-dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: rgba(255,255,255,0.5); cursor: pointer; border: none;
+      padding: 0; transition: background 0.2s;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .gallery-dot.active { background: white; }
+    .gallery-arrow {
+      position: absolute; top: 50%; transform: translateY(-50%);
+      background: rgba(0,0,0,0.35); color: white; border: none;
+      width: 36px; height: 36px; border-radius: 50%;
+      font-size: 1rem; cursor: pointer; z-index: 2;
+      display: flex; align-items: center; justify-content: center;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .gallery-arrow:active { background: rgba(0,0,0,0.6); }
+    .gallery-prev { left: 8px; }
+    .gallery-next { right: 8px; }
+
+    .loc-details { display: grid; grid-template-columns: 1fr; gap: 0.6rem; margin-bottom: 1.1rem; }
+    .loc-card { background: var(--parchment); border-radius: 11px; padding: 0.85rem 1rem; }
+    .loc-card-label {
+      font-family: 'Courier Prime', monospace; font-size: 0.62rem;
+      letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-light); margin-bottom: 0.25rem;
+    }
+    .loc-card-val { font-family: 'Playfair Display', serif; font-size: 0.95rem; font-weight: 700; color: var(--forest-deep); }
+    .loc-card p { font-size: 0.82rem; color: var(--text-mid); margin-top: 0.3rem; line-height: 1.55; }
+    .amenities-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; margin-top: 0.75rem; }
+    .amenity {
+      display: flex; align-items: center; gap: 0.4rem;
+      background: white; border: 1px solid var(--border); border-radius: 8px;
+      padding: 0.5rem 0.65rem; font-size: 0.8rem; color: var(--text-mid);
+    }
+    .link-row { display: flex; gap: 0.6rem; margin-top: 1rem; flex-wrap: wrap; }
+    .link-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem;
+      background: var(--forest); color: white; text-decoration: none;
+      border-radius: 9px; padding: 0.75rem 1.1rem;
+      font-family: 'Lora', serif; font-size: 0.88rem;
+      transition: background 0.18s; flex: 1; min-height: var(--tap);
+      text-align: center;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .link-btn:active { background: var(--forest-mid); }
+    .link-btn.outline {
+      background: transparent; color: var(--forest); border: 2px solid var(--forest);
+    }
+    .link-btn.outline:active { background: var(--parchment); }
+
+    /* ── CHECKOUT ── */
+    .checkout-grid { display: flex; flex-direction: column; gap: 0.25rem; }
+
+    /* ── OWNERSHIP LIST ── */
+    .ownership-list { display: flex; flex-direction: column; gap: 0.35rem; margin-top: 0.75rem; }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center; padding: 2rem 1rem 3rem;
+      color: var(--text-lighter); font-size: 0.72rem;
+      font-family: 'Courier Prime', monospace; letter-spacing: 0.12em;
+    }
+
+    /* ── DESKTOP ENHANCEMENTS ── */
+    @media (min-width: 640px) {
+      .site-header { padding: 3rem 2rem 2.5rem; }
+      .tabs-container { padding: 0 1.25rem; }
+      .tab-nav {
+        grid-template-columns: repeat(9, 1fr);
+        gap: 0.2rem;
+      }
+      .tab-btn {
+        border-radius: 9px 9px 0 0;
+        font-size: 0.84rem;
+        min-height: 58px;
+      }
+      .tab-content { padding: 2rem; border-radius: 0 12px 12px 12px; }
+      .principles-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+      .assignments-list { flex-direction: row; flex-wrap: wrap; }
+      .assignment-item { flex: none; }
+      .list-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.28rem; }
+      .loc-details { grid-template-columns: 1fr 1fr; }
+      .loc-gallery { height: 300px; }
+      .amenities-grid { grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); }
+      .meal-cards { display: none; }
+      .meal-wrap { display: block; overflow-x: auto; }
+      .meal-table { width: 100%; border-collapse: collapse; font-size: 0.87rem; }
+      .meal-table th {
+        background: var(--forest); color: white;
+        font-family: 'Courier Prime', monospace; font-size: 0.7rem;
+        letter-spacing: 0.1em; text-transform: uppercase;
+        padding: 0.7rem 1rem; text-align: left;
+      }
+      .meal-table td { padding: 0.72rem 1rem; border-bottom: 1px solid var(--parchment); color: var(--text-mid); }
+      .meal-table tr:hover td { background: var(--parchment); }
+      .meal-table .day-col { font-family: 'Playfair Display', serif; font-weight: 700; color: var(--forest); white-space: nowrap; }
+      .meal-table .na-col { color: var(--text-lighter); font-style: italic; }
+      .act-grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+      .day-title { font-size: 1.5rem; }
+    }
+
+    /* Hide desktop meal table on mobile */
+    .meal-wrap { display: none; }
+    @media (min-width: 640px) { .meal-wrap { display: block; } .meal-cards { display: none; } }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-pretitle">🌲 Memorial Day Weekend · May 21–25, 2025</div>
+    <h1 class="header-title">Tvaroh Family<br>Weekend Agenda</h1>
+    <p class="header-subtitle">Wild Timber Lodge · Oxford, Wisconsin</p>
+    <div class="header-meta">
+      <span class="meta-chip">📅 5 Days · 4 Nights</span>
+      <span class="meta-chip">🏡 6,000 sqft · 10 Acres</span>
+      <span class="meta-chip">⭐ 4.98 Rating</span>
+      <span class="meta-chip">👨‍👩‍👧‍👦 10 People</span>
+    </div>
+    <div class="attendees">
+      <span class="attendee-chip">Gramps</span>
+      <span class="attendee-chip">Debbie</span>
+      <span class="attendee-chip">John</span>
+      <span class="attendee-chip">Scott</span>
+      <span class="attendee-chip">Dani</span>
+      <span class="attendee-chip">AnnaLee</span>
+      <span class="attendee-chip">Jacob</span>
+      <span class="attendee-chip">Samantha</span>
+      <span class="attendee-chip">Scot</span>
+      <span class="attendee-chip">Tommy</span>
+    </div>
+    <button class="principles-toggle open" onclick="togglePrinciples(this)">
+      <span>📜 Weekend Principles</span>
+      <span class="principles-chevron">▼</span>
+    </button>
+    <div class="principles-content open" id="principles-panel">
+      <div class="principles-grid">
+        <div class="principle-item"><div class="principle-dot"></div><span><strong>Dinner together</strong> every night</span></div>
+        <div class="principle-item"><div class="principle-dot"></div><span><strong>Evening time together</strong> — games, fire, cards, bar, or stories</span></div>
+        <div class="principle-item"><div class="principle-dot"></div><span><strong>Gramps-friendly pacing</strong> — every day has a comfortable lodge/scenic option</span></div>
+        <div class="principle-item"><div class="principle-dot"></div><span><strong>AnnaLee-safe food</strong> — GF/DF/SF options built into every meal</span></div>
+        <div class="principle-item"><div class="principle-dot"></div><span><strong>Flexible daytime</strong> — not everyone has to do everything</span></div>
+        <div class="principle-item"><div class="principle-dot"></div><span><strong>Shared ownership</strong> — different people own meals, games, fire, drinks, cleanup</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="tabs-container">
+  <nav class="tab-nav" id="tabNav">
+    <button class="tab-btn active" onclick="switchTab('location',this)">
+      <span class="tab-sub">LODGE</span>Location
+    </button>
+    <button class="tab-btn" onclick="switchTab('thu',this)">
+      <span class="tab-sub">MAY 21</span>Thu
+    </button>
+    <button class="tab-btn" onclick="switchTab('fri',this)">
+      <span class="tab-sub">MAY 22</span>Fri
+    </button>
+    <button class="tab-btn" onclick="switchTab('sat',this)">
+      <span class="tab-sub">MAY 23</span>Sat
+    </button>
+    <button class="tab-btn" onclick="switchTab('sun',this)">
+      <span class="tab-sub">MAY 24</span>Sun
+    </button>
+    <button class="tab-btn" onclick="switchTab('mon',this)">
+      <span class="tab-sub">MAY 25</span>Mon
+    </button>
+    <button class="tab-btn" onclick="switchTab('meals',this)">
+      <span class="tab-sub">SUMMARY</span>Meals
+    </button>
+    <button class="tab-btn" onclick="switchTab('grocery',this)">
+      <span class="tab-sub">SHOP</span>Grocery
+    </button>
+    <button class="tab-btn" onclick="switchTab('packing',this)">
+      <span class="tab-sub">BRING</span>Packing
+    </button>
+  </nav>
+
+  <div class="tab-content">
+
+    <!-- LOCATION -->
+    <div class="tab-panel active" id="tab-location">
+      <div class="loc-gallery" id="gallery">
+        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQxMDk5MTAyOTk0MzgxNTI1MQ==/original/8641d709-9a53-4281-84a9-84a1796a7430.png?im_w=720" alt="Wild Timber Lodge exterior" class="active">
+        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQxMDk5MTAyOTk0MzgxNTI1MQ==/original/67915b0f-f4bd-4057-bb7f-6c34707bd815.jpeg?im_w=720" alt="Lodge interior">
+        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQxMDk5MTAyOTk0MzgxNTI1MQ==/original/0fc25c8b-8d6a-4dc8-9bbc-383acc1c012e.jpeg?im_w=720" alt="Lodge room">
+        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQxMDk5MTAyOTk0MzgxNTI1MQ==/original/cd38be95-edbf-45cd-96a9-1a42dd49f2bb.jpeg?im_w=720" alt="Lodge amenity">
+        <img src="https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQxMDk5MTAyOTk0MzgxNTI1MQ==/original/aa00fa58-eb41-4061-89e3-dbac1a2cb0ec.jpeg?im_w=720" alt="Lodge grounds">
+        <button class="gallery-arrow gallery-prev" onclick="moveGallery(-1)">&#8249;</button>
+        <button class="gallery-arrow gallery-next" onclick="moveGallery(1)">&#8250;</button>
+        <div class="gallery-dots" id="galleryDots"></div>
+      </div>
+
+      <div class="loc-details">
+        <div class="loc-card">
+          <div class="loc-card-label">Property</div>
+          <div class="loc-card-val">Wild Timber Lodge</div>
+          <p>Oxford, Wisconsin — 15 min outside Wisconsin Dells. 6,000 sq ft on 10 private acres of pine woods.</p>
+        </div>
+        <div class="loc-card">
+          <div class="loc-card-label">Dates</div>
+          <div class="loc-card-val">Thu May 21 – Mon May 25</div>
+          <p>Check-in: 4:00 PM Thursday<br>Check-out: 10:00 AM Monday<br>🔑 Self check-in via keypad</p>
+        </div>
+        <div class="loc-card">
+          <div class="loc-card-label">Capacity</div>
+          <div class="loc-card-val">16+ guests · 6 bed · 3 bath</div>
+          <p>12 beds. Guest Favorite — Top 5% of Airbnb homes. ⭐ 4.98 / 60 reviews.</p>
+        </div>
+        <div class="loc-card">
+          <div class="loc-card-label">Host</div>
+          <div class="loc-card-val">Lindsay · Superhost</div>
+          <p>11 months hosting. Rated highly for reliability, cleanliness, and communication.</p>
+        </div>
+      </div>
+
+      <h3 class="section-heading">Lodge Amenities</h3>
+      <div class="amenities-grid">
+        <div class="amenity">⛳ Golf Simulator</div>
+        <div class="amenity">🧖 4-Person Sauna</div>
+        <div class="amenity">🎮 Arcade Games</div>
+        <div class="amenity">🎱 Pool Table</div>
+        <div class="amenity">🎬 100" Theater Room</div>
+        <div class="amenity">🍺 Custom Yard Bar</div>
+        <div class="amenity">🔥 Double Fire Pit</div>
+        <div class="amenity">🛝 Full Playground</div>
+        <div class="amenity">🌲 Wooded Trail</div>
+        <div class="amenity">🍳 Cedar Kitchen</div>
+        <div class="amenity">💪 At-Home Gym</div>
+        <div class="amenity">🏠 Gas Fireplace</div>
+      </div>
+
+      <div class="link-row">
+        <a href="https://www.airbnb.com/rooms/1410991029943815251" target="_blank" class="link-btn">🏡 View Airbnb</a>
+        <a href="https://maps.google.com/?q=Wild+Timber+Lodge+Oxford+Wisconsin" target="_blank" class="link-btn outline">🗺 Directions</a>
+      </div>
+
+      <div style="margin-top:1.5rem;">
+        <h3 class="section-heading">About the Property</h3>
+        <p style="font-size:0.9rem;color:var(--text-mid);line-height:1.75;">
+          Wild Timber Lodge is a 6,000 sq ft retreat on 10 acres of pine woods, 15 minutes from the Wisconsin Dells. The cedar-lined kitchen with double oven and gas burners seats 10+ at the main dining table. Downstairs: arcade room, theater room with full wet bar and 100" surround sound TV, and golf simulator. Outside: two fire pits (seats 16), a custom yard bar with deck, full playground, and a wooded walking trail to a hidden meditation spot. The primary bedroom "Crystal Cave" is right off the deck — ideal for Gramps, with easy bathroom access and beautiful sunset views.
+        </p>
+      </div>
+    </div>
+
+    <!-- THURSDAY -->
+    <div class="tab-panel" id="tab-thu">
+      <div class="day-header">
+        <div class="day-badge">
+          <div class="db-month">MAY</div>
+          <div class="db-num">21</div>
+          <div class="db-day">THU</div>
+        </div>
+        <div class="day-title-block">
+          <h2 class="day-title">Arrival + Portillo's Night</h2>
+          <p class="day-theme">Easy arrival, unpack, settle in, enjoy the lodge.</p>
+          <p class="day-summary">Everyone arrives, claims rooms, and kicks off the weekend with Portillo's. Low-key, high-energy — let the lodge wow everyone.</p>
+        </div>
+      </div>
+      <div class="assignments-block">
+        <div class="assignments-title">📋 Day Assignments</div>
+        <div class="assignments-list">
+          <div class="assignment-item"><span class="assignment-role">Food Setup</span><span class="assignment-sep">·</span><span class="assignment-owner">Scott + Debbie</span></div>
+          <div class="assignment-item"><span class="assignment-role">Games Setup</span><span class="assignment-sep">·</span><span class="assignment-owner">AnnaLee + Tommy</span></div>
+          <div class="assignment-item"><span class="assignment-role">Gramps Comfort</span><span class="assignment-sep">·</span><span class="assignment-owner">Everyone</span></div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">4:00 PM</span>
+          <span class="block-label">🏡 Check-In Begins</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <ul>
+            <li>Unpack and settle in</li>
+            <li>Assign bedrooms — Gramps gets best access: clear paths, bathroom proximity, comfortable seating</li>
+            <li>Set up snack and drink station</li>
+            <li>Explore the lodge!</li>
+          </ul>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">5:00 PM</span>
+          <span class="block-label">🎯 Yard Games + Lodge Exploring</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <div class="act-grid">
+            <div class="act-group">
+              <div class="act-group-title">Outdoor Games</div>
+              <ul><li>Bags</li><li>Ladder golf</li><li>Washer toss</li></ul>
+            </div>
+            <div class="act-group">
+              <div class="act-group-title">Indoor Options</div>
+              <ul><li>Pool table</li><li>Golf simulator</li><li>Cards</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">6:30 PM</span>
+          <span class="block-label">🍖 Dinner — Portillo's Arrival Buffet</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <div class="subsec-title">Menu</div>
+          <ul>
+            <li>Italian beef</li>
+            <li>Rolls + gluten-free rolls</li>
+            <li>Sweet peppers / hot giardiniera</li>
+            <li>Big salad · Fruit tray</li>
+            <li>Chips, fries, or roasted potatoes</li>
+            <li>Optional: hot dogs / sausage / chicken</li>
+          </ul>
+          <div class="annalee-wrap">
+            <button class="annalee-toggle collapsed" onclick="toggleAnnalee(this)">🌿 AnnaLee Notes (GF/DF/SF)<span class="annalee-chevron">▼</span></button>
+            <div class="annalee-content">
+              <ul>
+                <li>Keep rolls separate — have GF roll option available</li>
+                <li>Confirm safe salad dressing</li>
+                <li>Keep cheese / dairy toppings on the side</li>
+                <li>Check taco seasoning and sauces for soy ingredients</li>
+                <li>Have a backup GF/DF/SF protein or salad option if needed</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">8:00 PM</span>
+          <span class="block-label">🌙 Lodge Night</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <ul>
+            <li>Golf simulator challenge</li>
+            <li>Pool / cards</li>
+            <li>Optional fire if weather cooperates</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- FRIDAY -->
+    <div class="tab-panel" id="tab-fri">
+      <div class="day-header">
+        <div class="day-badge">
+          <div class="db-month">MAY</div>
+          <div class="db-num">22</div>
+          <div class="db-day">FRI</div>
+        </div>
+        <div class="day-title-block">
+          <h2 class="day-title">Lodge Day + John's Ribs + Game Night</h2>
+          <p class="day-theme">Lodge anchor day — optional Dells run in the morning, ribs in the evening, game night after.</p>
+          <p class="day-summary">A proper lodge day. John gets all the time he needs for the ribs while some folks explore the Dells. Everyone's back for dinner, then game night and bonfire to close it out.</p>
+        </div>
+      </div>
+      <div class="assignments-block">
+        <div class="assignments-title">📋 Day Assignments</div>
+        <div class="assignments-list">
+          <div class="assignment-item"><span class="assignment-role">🍳 Breakfast</span><span class="assignment-sep">·</span><span class="assignment-owner">Debbie + Scott</span></div>
+          <div class="assignment-item"><span class="assignment-role">🍖 Dinner (Ribs)</span><span class="assignment-sep">·</span><span class="assignment-owner">John</span></div>
+          <div class="assignment-item"><span class="assignment-role">Yard Game Bracket</span><span class="assignment-sep">·</span><span class="assignment-owner">Tommy + Jacob</span></div>
+          <div class="assignment-item"><span class="assignment-role">🎲 Game Night</span><span class="assignment-sep">·</span><span class="assignment-owner">Samantha + Scot</span></div>
+          <div class="assignment-item"><span class="assignment-role">🔥 Fire / S'mores</span><span class="assignment-sep">·</span><span class="assignment-owner">AnnaLee</span></div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">8:30 AM</span>
+          <span class="block-label">🍳 Breakfast — Eggs, Bacon & Omelets</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <ul>
+            <li>Eggs your way — omelets, scrambled, fried</li>
+            <li>Bacon + sausage, toast / GF toast, fruit, coffee</li>
+            <li>Debbie + Scott own this one</li>
+          </ul>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">10:00 AM</span>
+          <span class="block-label">🌲 Morning Activities — Pick Your Track</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <p style="font-size:0.86rem;color:var(--text-mid);margin:0.4rem 0;">John starts the ribs. Everyone else picks their adventure — back together for lunch.</p>
+          <div class="act-grid">
+            <div class="act-group">
+              <div class="act-group-title">Active</div>
+              <ul>
+                <li>Hike — property trail or nearby</li>
+                <li>Golf (outdoor course)</li>
+                <li>Yard games warm-up</li>
+                <li>Walk the 10 acres</li>
+              </ul>
+            </div>
+            <div class="act-group">
+              <div class="act-group-title">Gramps-Friendly</div>
+              <ul>
+                <li>Golf simulator</li>
+                <li>Sauna</li>
+                <li>Cards / pool table</li>
+                <li>Sit outside, scenic hang</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">12:30 PM</span>
+          <span class="block-label">🥪 Lunch — Sandwich & Snack Bar</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <ul>
+            <li>Turkey / ham / chicken, lettuce wraps, GF bread + regular bread</li>
+            <li>Hummus, chips, fruit, pickles</li>
+            <li>Leftover Portillo's if available</li>
+          </ul>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">2:30 PM</span>
+          <span class="block-label">🏡 Afternoon at the Lodge</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <div class="act-grid">
+            <div class="act-group">
+              <div class="act-group-title">Outdoor</div>
+              <ul><li>Bags / ladder golf</li><li>Washer toss</li><li>Fire pit hang</li></ul>
+            </div>
+            <div class="act-group">
+              <div class="act-group-title">Indoor</div>
+              <ul><li>Pool table</li><li>Theater room</li><li>Cards / board games</li><li>Sauna</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">6:30 PM</span>
+          <span class="block-label">🍖 Dinner — John's Ribs Night</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <ul>
+            <li>John's ribs + BBQ chicken backup</li>
+            <li>Corn, roasted potatoes, vinegar slaw, baked beans</li>
+            <li>Watermelon, salad, rolls on the side</li>
+          </ul>
+          <div class="annalee-wrap">
+            <button class="annalee-toggle collapsed" onclick="toggleAnnalee(this)">🌿 AnnaLee Notes (GF/DF/SF)<span class="annalee-chevron">▼</span></button>
+            <div class="annalee-content">
+              <ul>
+                <li>Confirm BBQ sauce is GF/DF/SF — many contain soy</li>
+                <li>Keep some meat unsauced if needed</li>
+                <li>Avoid butter on corn/potatoes — or keep butter on the side</li>
+                <li>Use vinegar slaw, not creamy slaw</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">8:00 PM</span>
+          <span class="block-label">🎲 Required Game Night</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <div class="badge-row">
+            <span class="badge">🎯 Slate Game</span>
+            <span class="badge">🃏 Cards</span>
+            <span class="badge">✏️ Telestrations</span>
+            <span class="badge">🔵 Codenames</span>
+            <span class="badge">💰 Left Right Center</span>
+            <span class="badge">🧠 Family Trivia</span>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">9:30 PM</span>
+          <span class="block-label">🔥 Bonfire + S'mores</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <ul><li>Regular: graham crackers, chocolate, marshmallows</li></ul>
+          <div class="annalee-wrap">
+            <button class="annalee-toggle collapsed" onclick="toggleAnnalee(this)">🌿 AnnaLee Notes (GF/DF/SF)<span class="annalee-chevron">▼</span></button>
+            <div class="annalee-content">
+              <ul>
+                <li>GF graham crackers (pack separately)</li>
+                <li>Dairy-free chocolate</li>
+                <li>Regular supplies for everyone else</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SATURDAY -->
+    <div class="tab-panel" id="tab-sat">
+      <div class="day-header">
+        <div class="day-badge">
+          <div class="db-month">MAY</div>
+          <div class="db-num">23</div>
+          <div class="db-day">SAT</div>
+        </div>
+        <div class="day-title-block">
+          <h2 class="day-title">Yard Games Classic + Dells Dinner Night</h2>
+          <p class="day-theme">Kids own the Dells all day — everyone reunites for dinner out together.</p>
+          <p class="day-summary">Kids peel off to the Wisconsin Dells for the day while the adults hold down the lodge and run the Yard Games Classic. The whole family meets up for dinner out in the evening.</p>
+        </div>
+      </div>
+      <div class="assignments-block">
+        <div class="assignments-title">📋 Day Assignments</div>
+        <div class="assignments-list">
+          <div class="assignment-item"><span class="assignment-role">Yard Game Bracket</span><span class="assignment-sep">·</span><span class="assignment-owner">Tommy + Jacob</span></div>
+          <div class="assignment-item"><span class="assignment-role">🍽 Dinner Reservation</span><span class="assignment-sep">·</span><span class="assignment-owner">AnnaLee</span></div>
+          <div class="assignment-item"><span class="assignment-role">Kids Dells Logistics</span><span class="assignment-sep">·</span><span class="assignment-owner">TBD</span></div>
+          <div class="assignment-item"><span class="assignment-role">🔥 Fire / Bar Night</span><span class="assignment-sep">·</span><span class="assignment-owner">Scotty + Johnny</span></div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">8:30 AM</span>
+          <span class="block-label">🥞 Breakfast — Pancakes / Waffles</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <ul>
+            <li>Pancakes or waffles (+ GF/DF option)</li>
+            <li>Bacon / sausage, eggs, fruit, coffee</li>
+          </ul>
+          <div class="annalee-wrap">
+            <button class="annalee-toggle collapsed" onclick="toggleAnnalee(this)">🌿 AnnaLee Notes (GF/DF/SF)<span class="annalee-chevron">▼</span></button>
+            <div class="annalee-content">
+              <ul>
+                <li>GF/DF pancake batter — use a separate pan</li>
+                <li>Check pancake mix and syrup for hidden soy</li>
+                <li>Cook eggs on a clean surface</li>
+                <li>Dairy-free butter option</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">10:00 AM</span>
+          <span class="block-label">🎢 Kids Head to the Dells — Adults at Lodge</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <p style="font-size:0.86rem;color:var(--text-mid);margin:0.4rem 0;">Kids have the Dells to themselves. Plan to meet everyone at dinner around 6:00 PM.</p>
+          <div class="act-grid">
+            <div class="act-group">
+              <div class="act-group-title">Kids — Dells Options</div>
+              <ul>
+                <li>Noah's Ark / Kalahari waterparks</li>
+                <li>Go-karts + mini golf</li>
+                <li>Arcade / laser tag</li>
+                <li>Walk the strip, grab lunch in town</li>
+              </ul>
+            </div>
+            <div class="act-group">
+              <div class="act-group-title">Adults — Lodge</div>
+              <ul>
+                <li>Yard games warm-up</li>
+                <li>Sauna / golf simulator</li>
+                <li>Walk the property trail</li>
+                <li>Gramps-friendly hang</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">12:30 PM</span>
+          <span class="block-label">🥪 Lunch — Adults at Lodge</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <ul>
+            <li>Turkey / ham / chicken, lettuce wraps, GF bread + regular bread</li>
+            <li>Hummus, chips, fruit, pickles</li>
+            <li>Kids grab lunch in the Dells on their own</li>
+          </ul>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">2:00 PM</span>
+          <span class="block-label">🏆 Yard Games Classic — Full Bracket</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <div class="act-grid">
+            <div class="act-group">
+              <div class="act-group-title">Events</div>
+              <ul><li>Bags</li><li>Ladder golf</li><li>Washer toss</li></ul>
+            </div>
+            <div class="act-group">
+              <div class="act-group-title">Format</div>
+              <ul>
+                <li>Random doubles teams</li>
+                <li>Each game to 11 or 15</li>
+                <li>Gramps = official judge / scorekeeper</li>
+                <li>Winner gets bragging rights 🥇</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">5:00 PM</span>
+          <span class="block-label">🚗 Head to the Dells — Everyone</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <ul>
+            <li>Adults wrap up and drive in — kids meet at the restaurant</li>
+            <li>AnnaLee has the reservation locked down</li>
+            <li>Coordinate meeting point with kids group ahead of time</li>
+          </ul>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">6:00 PM</span>
+          <span class="block-label">🍽 Dinner Out in the Dells — Full Family</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <p style="font-size:0.86rem;color:var(--text-mid);margin:0.4rem 0 0.4rem;"><strong>AnnaLee</strong> owns the reservation — somewhere with GF/DF/SF options that works for the whole group.</p>
+          <ul>
+            <li>GF/DF/SF options available for AnnaLee</li>
+            <li>Casual — kids may be in swimsuits</li>
+            <li>Not overly slow service for a group this size</li>
+          </ul>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">8:00 PM</span>
+          <span class="block-label">🔥 Return to Lodge — Bar Night + Fire</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <ul>
+            <li>Scotty &amp; Johnny's Bar opens early</li>
+            <li>Bonfire + cards</li>
+            <li>Light yard games if the energy's there</li>
+            <li>Movie / theater room option</li>
+          </ul>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle" onclick="toggleBlock(this)">
+          <span class="block-time">Evening</span>
+          <span class="block-label">⛪ Optional — Catholic Mass</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content">
+          <ul>
+            <li>Saturday evening Mass fulfills Sunday obligation</li>
+            <li>Check local parishes near Oxford / Wisconsin Dells for times</li>
+            <li>Could coordinate before or after dinner depending on Mass time</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- SUNDAY -->
+    <div class="tab-panel" id="tab-sun">
+      <div class="day-header">
+        <div class="day-badge">
+          <div class="db-month">MAY</div>
+          <div class="db-num">24</div>
+          <div class="db-day">SUN</div>
+        </div>
+        <div class="day-title-block">
+          <h2 class="day-title">Flexible Day + Taco Night + Bar Night</h2>
+          <p class="day-theme">Final full day — Triple Crown, taco dinner, bar night, family awards.</p>
+          <p class="day-summary">The grand finale — Scotty's risotto at lunch, the Tvaroh Triple Crown yard games, taco night with homemade chorizo, Scotty & Johnny's Bar, and Gramps delivering the family awards.</p>
+        </div>
+      </div>
+      <div class="assignments-block">
+        <div class="assignments-title">📋 Day Assignments</div>
+        <div class="assignments-list">
+          <div class="assignment-item"><span class="assignment-role">🍚 Lunch Risotto</span><span class="assignment-sep">·</span><span class="assignment-owner">Scott</span></div>
+          <div class="assignment-item"><span class="assignment-role">🌮 Taco Night</span><span class="assignment-sep">·</span><span class="assignment-owner">Scott + Dani + helpers</span></div>
+          <div class="assignment-item"><span class="assignment-role">🏆 Yard Game Finals</span><span class="assignment-sep">·</span><span class="assignment-owner">Scot + Tommy</span></div>
+          <div class="assignment-item"><span class="assignment-role">🍹 Bar Night</span><span class="assignment-sep">·</span><span class="assignment-owner">Scotty + Johnny</span></div>
+          <div class="assignment-item"><span class="assignment-role">🏅 Family Awards</span><span class="assignment-sep">·</span><span class="assignment-owner">Gramps</span></div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">8:30 AM</span>
+          <span class="block-label">🥤 Breakfast — Smoothies / Bagels / Eggs</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <ul>
+            <li>Bagels / GF bagels, smoothies, yogurt / dairy-free yogurt</li>
+            <li>Fruit, eggs, coffee</li>
+          </ul>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle" onclick="toggleBlock(this)">
+          <span class="block-time">10:00 AM</span>
+          <span class="block-label">Optional Morning — Three Tracks</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content">
+          <div class="act-grid-3">
+            <div class="act-group">
+              <div class="act-group-title">Option A — Hike</div>
+              <ul><li>Dani + Scott lead</li><li>Anyone can join</li></ul>
+            </div>
+            <div class="act-group">
+              <div class="act-group-title">Option B — Golf</div>
+              <ul><li>Outdoor golf</li><li>Golf simulator</li></ul>
+            </div>
+            <div class="act-group">
+              <div class="act-group-title">Option C — Lodge</div>
+              <ul><li>Coffee + cards</li><li>Sauna, theater</li><li>Yard games, fire pit</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">12:30 PM</span>
+          <span class="block-label">🍚 Lunch — Scotty's Risotto (or Leftovers)</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <div class="subsec-title">Risotto Options</div>
+          <ul>
+            <li>Lemon asparagus risotto</li>
+            <li>Sausage / pea risotto</li>
+            <li>Chicken pesto risotto</li>
+          </ul>
+          <div class="annalee-wrap">
+            <button class="annalee-toggle collapsed" onclick="toggleAnnalee(this)">🌿 AnnaLee Notes (GF/DF/SF)<span class="annalee-chevron">▼</span></button>
+            <div class="annalee-content">
+              <ul>
+                <li>Use GF stock</li>
+                <li>Use olive oil instead of butter</li>
+                <li>Keep parmesan on the side</li>
+                <li>Make one dairy-free batch if needed</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">3:30 PM</span>
+          <span class="block-label">🏆 Tvaroh Triple Crown Yard Games</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <div class="act-grid">
+            <div class="act-group">
+              <div class="act-group-title">Events</div>
+              <ul><li>Bags</li><li>Ladder golf</li><li>Washer toss</li></ul>
+            </div>
+            <div class="act-group">
+              <div class="act-group-title">Bonus Points</div>
+              <ul>
+                <li>Best team name</li>
+                <li>Best comeback</li>
+                <li>Best trash talk</li>
+                <li>Best Gramps-approved form</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">6:30 PM</span>
+          <span class="block-label">🌮 Dinner — Taco Night with Homemade Chorizo</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <ul>
+            <li>Homemade chorizo + chicken or beef</li>
+            <li>Rice, beans, corn tortillas, tortilla chips</li>
+            <li>Lettuce, salsa, guacamole, pickled onions, jalapeños</li>
+            <li>Cheese and sour cream on the side</li>
+          </ul>
+          <div class="annalee-wrap">
+            <button class="annalee-toggle collapsed" onclick="toggleAnnalee(this)">🌿 AnnaLee Notes (GF/DF/SF)<span class="annalee-chevron">▼</span></button>
+            <div class="annalee-content">
+              <ul>
+                <li>Corn tortillas / chips (naturally GF ✓)</li>
+                <li>Confirm chorizo ingredients are GF/DF/SF before cooking — many contain soy</li>
+                <li>Keep dairy toppings (cheese, sour cream) clearly separated</li>
+                <li>Use clean dedicated serving utensils</li>
+                <li>Check seasoning packets and salsas for soy</li>
+                <li>Make taco bowls easy to assemble GF/DF/SF style</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">8:00 PM</span>
+          <span class="block-label">🍸 Scotty & Johnny's Bar</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <ul>
+            <li>Signature cocktails + mocktails</li>
+            <li>Family playlist · Bar snacks</li>
+            <li>Cards · Pool · Golf simulator</li>
+          </ul>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">9:00 PM</span>
+          <span class="block-label">🏅 Family Awards + Gramps Stories</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <div class="badge-row">
+            <span class="badge">👨‍🍳 Best Cook</span>
+            <span class="badge">🏆 Best Game Player</span>
+            <span class="badge">🤝 Best Helper</span>
+            <span class="badge">😂 Best Laugh</span>
+            <span class="badge">🔥 Most Competitive</span>
+            <span class="badge">🌙 Best Fire Pit Philosopher</span>
+            <span class="badge">💪 Best Comeback</span>
+            <span class="badge">🍹 Best Lodge Bartender</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MONDAY -->
+    <div class="tab-panel" id="tab-mon">
+      <div class="day-header">
+        <div class="day-badge">
+          <div class="db-month">MAY</div>
+          <div class="db-num">25</div>
+          <div class="db-day">MON</div>
+        </div>
+        <div class="day-title-block">
+          <h2 class="day-title">Checkout Morning</h2>
+          <p class="day-theme">Simple breakfast, clean up together, leave on time.</p>
+          <p class="day-summary">Keep it easy — grab breakfast, pack up as a team, and wheels up by 10:00 AM. Leave the lodge better than you found it.</p>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">7:30 AM</span>
+          <span class="block-label">☕ Grab-and-Go Breakfast</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <ul>
+            <li>Coffee · Fruit · Muffins / GF muffins</li>
+            <li>Protein bars · Bagels / GF bagels</li>
+            <li>Leftover eggs or egg bites</li>
+          </ul>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">8:30 AM</span>
+          <span class="block-label">🧹 Pack and Clean — All Hands</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <div class="subsec-title">Checkout Checklist — tap to check off</div>
+          <div class="checkout-grid" style="margin-top:0.5rem;">
+            <label class="list-item rust-check" onclick="toggleCheck(event, this)"><input type="checkbox"> <span>Empty fridge</span></label>
+            <label class="list-item rust-check" onclick="toggleCheck(event, this)"><input type="checkbox"> <span>Pack coolers</span></label>
+            <label class="list-item rust-check" onclick="toggleCheck(event, this)"><input type="checkbox"> <span>Take out all trash</span></label>
+            <label class="list-item rust-check" onclick="toggleCheck(event, this)"><input type="checkbox"> <span>Load cars</span></label>
+            <label class="list-item rust-check" onclick="toggleCheck(event, this)"><input type="checkbox"> <span>Check all bedrooms + bathrooms</span></label>
+            <label class="list-item rust-check" onclick="toggleCheck(event, this)"><input type="checkbox"> <span>Gather all games</span></label>
+            <label class="list-item rust-check" onclick="toggleCheck(event, this)"><input type="checkbox"> <span>Final kitchen sweep</span></label>
+            <label class="list-item rust-check" onclick="toggleCheck(event, this)"><input type="checkbox"> <span>Collect GF/DF/SF separate utensils</span></label>
+          </div>
+        </div>
+      </div>
+      <div class="schedule-block">
+        <button class="block-toggle open" onclick="toggleBlock(this)">
+          <span class="block-time">10:00 AM</span>
+          <span class="block-label">🚗 Checkout — Safe Travels!</span>
+          <span class="block-chevron">▼</span>
+        </button>
+        <div class="block-content open">
+          <p style="font-size:0.9rem;color:var(--text-mid);">Lock up, leave the lodge better than you found it, and hit the road. What a weekend. 🌲</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- MEALS -->
+    <div class="tab-panel" id="tab-meals">
+      <h2 class="section-heading">Meal Summary by Day</h2>
+
+      <!-- Mobile card layout -->
+      <div class="meal-cards">
+        <div class="meal-card">
+          <div class="meal-card-day">Thu · May 21</div>
+          <div class="meal-card-rows">
+            <span class="meal-label">Breakfast</span><span class="meal-val na">—</span>
+            <span class="meal-label">Lunch</span><span class="meal-val na">—</span>
+            <span class="meal-label">Dinner</span><span class="meal-val">Portillo's Arrival Buffet</span>
+            <span class="meal-label">Evening</span><span class="meal-val">Lodge games / fire</span>
+          </div>
+        </div>
+        <div class="meal-card">
+          <div class="meal-card-day">Fri · May 22</div>
+          <div class="meal-card-rows">
+            <span class="meal-label">Breakfast</span><span class="meal-val">Eggs, Bacon &amp; Omelets</span>
+            <span class="meal-label">Lunch</span><span class="meal-val">Sandwich &amp; snack bar</span>
+            <span class="meal-label">Dinner</span><span class="meal-val">John's Ribs Night 🍖</span>
+            <span class="meal-label">Evening</span><span class="meal-val">Game night + bonfire</span>
+          </div>
+        </div>
+        <div class="meal-card">
+          <div class="meal-card-day">Sat · May 23</div>
+          <div class="meal-card-rows">
+            <span class="meal-label">Breakfast</span><span class="meal-val">Pancakes / waffles</span>
+            <span class="meal-label">Lunch</span><span class="meal-val">Sandwich bar (adults at lodge)</span>
+            <span class="meal-label">Dinner</span><span class="meal-val">Dinner out in the Dells 🍽</span>
+            <span class="meal-label">Evening</span><span class="meal-val">Bar night + bonfire</span>
+          </div>
+        </div>
+        <div class="meal-card">
+          <div class="meal-card-day">Sun · May 24</div>
+          <div class="meal-card-rows">
+            <span class="meal-label">Breakfast</span><span class="meal-val">Smoothies / bagels / eggs</span>
+            <span class="meal-label">Lunch</span><span class="meal-val">Risotto or leftovers</span>
+            <span class="meal-label">Dinner</span><span class="meal-val">Taco Night w/ chorizo 🌮</span>
+            <span class="meal-label">Evening</span><span class="meal-val">Scotty & Johnny's Bar 🍸</span>
+          </div>
+        </div>
+        <div class="meal-card">
+          <div class="meal-card-day">Mon · May 25</div>
+          <div class="meal-card-rows">
+            <span class="meal-label">Breakfast</span><span class="meal-val">Grab-and-go</span>
+            <span class="meal-label">Lunch</span><span class="meal-val na">—</span>
+            <span class="meal-label">Dinner</span><span class="meal-val na">—</span>
+            <span class="meal-label">Evening</span><span class="meal-val">Checkout 🚗</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Desktop table layout -->
+      <div class="meal-wrap">
+        <table class="meal-table">
+          <thead>
+            <tr><th>Day</th><th>Breakfast</th><th>Lunch</th><th>Dinner</th><th>Evening</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="day-col">Thu · May 21</td>
+              <td class="na-col">—</td><td class="na-col">—</td>
+              <td>Portillo's Arrival Buffet</td>
+              <td>Lodge games / fire</td>
+            </tr>
+            <tr>
+              <td class="day-col">Fri · May 22</td>
+              <td>Eggs, bacon &amp; omelets</td>
+              <td>Sandwich &amp; snack bar</td>
+              <td>John's Ribs Night 🍖</td>
+              <td>Game night + bonfire</td>
+            </tr>
+            <tr>
+              <td class="day-col">Sat · May 23</td>
+              <td>Pancakes / waffles</td>
+              <td>Sandwich bar (adults)</td>
+              <td>Dinner out in the Dells 🍽</td>
+              <td>Bar night + bonfire</td>
+            </tr>
+            <tr>
+              <td class="day-col">Sun · May 24</td>
+              <td>Smoothies / bagels / eggs</td>
+              <td>Risotto or leftovers</td>
+              <td>Taco Night w/ chorizo 🌮</td>
+              <td>Scotty & Johnny's Bar 🍸</td>
+            </tr>
+            <tr>
+              <td class="day-col">Mon · May 25</td>
+              <td>Grab-and-go</td>
+              <td class="na-col">—</td><td class="na-col">—</td>
+              <td>Checkout 🚗</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="margin-top: 1.75rem;">
+        <h3 class="section-heading">Meal Ownership</h3>
+        <div class="assignments-list ownership-list">
+          <div class="assignment-item"><span class="assignment-role">Thu Dinner Setup</span><span class="assignment-sep">·</span><span class="assignment-owner">Scott + Debbie</span></div>
+          <div class="assignment-item"><span class="assignment-role">Fri Breakfast</span><span class="assignment-sep">·</span><span class="assignment-owner">Debbie + Scott</span></div>
+          <div class="assignment-item"><span class="assignment-role">Fri Dinner — John's Ribs</span><span class="assignment-sep">·</span><span class="assignment-owner">John</span></div>
+          <div class="assignment-item"><span class="assignment-role">Sat Dinner — Dells Restaurant</span><span class="assignment-sep">·</span><span class="assignment-owner">AnnaLee (reservation)</span></div>
+          <div class="assignment-item"><span class="assignment-role">Sun Lunch — Instant Pot Risotto</span><span class="assignment-sep">·</span><span class="assignment-owner">Scott</span></div>
+          <div class="assignment-item"><span class="assignment-role">Sun Dinner — Taco Night</span><span class="assignment-sep">·</span><span class="assignment-owner">Scott + Dani + helpers</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GROCERY -->
+    <div class="tab-panel" id="tab-grocery">
+      <h2 class="section-heading">Grocery List</h2>
+      <div class="info-note">Derived from all meals across the weekend. <span class="gf-tag">GF</span> = gluten-free, <span class="df-tag">DF</span> = dairy-free, and <span class="sf-tag">SF</span> = soy-free items are essential for AnnaLee — buy these even if you're unsure. Portillo's is a separate pre-order.</div>
+
+      <div class="list-section">
+        <div class="list-section-title">🥩 Proteins</div>
+        <div class="list-grid">
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Portillo's order (pre-ordered) — Italian beef, rolls, sweet peppers, hot giardiniera</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Ribs (pork) — large quantity for John's night</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>BBQ chicken backup</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span class="sf-tag">SF</span><span>Chorizo / chorizo ingredients — check for soy</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Chicken or beef (taco option)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Bacon / sausage</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Turkey / ham for sandwiches</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Hot dogs / brats (optional Thu)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Eggs (2+ dozen)</span></label>
+        </div>
+      </div>
+
+      <div class="list-section">
+        <div class="list-section-title">🥗 Produce & Dairy</div>
+        <div class="list-grid">
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Corn on the cob</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Asparagus (risotto)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Watermelon</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Mixed fruit (2+ trays)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Salad greens / mixed greens</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Cherry tomatoes, cucumbers</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Lettuce / lettuce wraps</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Avocados (guacamole)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Limes, jalapeños, onions, cilantro</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Pickled onions (make ahead)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Peas (risotto option)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Butter</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span class="df-tag">DF</span><span>Dairy-free butter</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Shredded cheese + sour cream (taco)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span class="df-tag">DF</span><span>Dairy-free yogurt</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Parmesan (risotto, side)</span></label>
+        </div>
+      </div>
+
+      <div class="list-section">
+        <div class="list-section-title">🍞 Bread, Grains & Pantry</div>
+        <div class="list-grid">
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Arborio rice (risotto)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Rice / beans (taco night)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Corn tortillas</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Regular sandwich bread</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Bagels</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Muffins (Mon morning)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Protein bars</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Pancake / waffle mix</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Salsa + jarred sauces</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Hummus</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Olive oil, dry wine (risotto)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Taco seasoning — check GF/SF</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>S'more supplies: marshmallows, chocolate, graham crackers</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span class="df-tag">DF</span><span>Dairy-free chocolate</span></label>
+        </div>
+      </div>
+
+      <div class="list-section">
+        <div class="list-section-title">🔥 BBQ & Condiments</div>
+        <div class="list-grid">
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span class="df-tag">DF</span><span class="sf-tag">SF</span><span>BBQ sauce — confirm DF/SF (many contain soy)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Mustard, ketchup, mayo</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Pickles</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Vinegar slaw mix</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Baked beans</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Salad dressings (confirm GF/DF-safe)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Olive oil, seasonings</span></label>
+        </div>
+      </div>
+
+      <div class="list-section">
+        <div class="list-section-title">🍿 Snacks</div>
+        <div class="list-grid">
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Tortilla chips</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Regular chips / snack chips</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Trail mix</span></label>
+        </div>
+      </div>
+
+      <div class="list-section">
+        <div class="list-section-title">☕ Beverages</div>
+        <div class="list-grid">
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Coffee (beans or grounds)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Regular creamer</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span class="df-tag">DF</span><span>Dairy-free creamer</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Water (cases)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Juice / soda / seltzers</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Smoothie ingredients</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Bar supplies (cocktail / mocktail)</span></label>
+        </div>
+      </div>
+
+      <div class="list-section">
+        <div class="list-section-title">🛒 Kitchen Supplies</div>
+        <div class="list-grid">
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Foil pans (multiple sizes)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Zip bags (gallon + quart)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Painter's tape + Sharpie (labeling)</span></label>
+          <label class="list-item" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Separate serving utensils (GF/DF/SF)</span></label>
+        </div>
+      </div>
+
+      <div class="info-note" style="margin-top:0.5rem;">
+        🍖 <strong>Pre-order from Portillo's separately:</strong> Italian beef, rolls, sweet peppers, hot giardiniera.
+      </div>
+    </div>
+
+    <!-- PACKING -->
+    <div class="tab-panel" id="tab-packing">
+      <h2 class="section-heading">Key Packing List</h2>
+
+      <div class="list-section">
+        <div class="list-section-title rust-title">🍽 Food / Kitchen (Bring from Home)</div>
+        <div class="list-grid">
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span class="gf-tag">GF</span><span>GF bread / buns / tortillas</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span class="df-tag">DF</span><span>Dairy-free chocolate</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span class="gf-tag">GF</span><span>GF graham crackers</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span class="df-tag">DF</span><span>Dairy-free yogurt</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span class="df-tag">DF</span><span>Dairy-free creamer</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span class="gf-tag">GF</span><span>GF stock for risotto</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Corn tortillas</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Tortilla chips</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Separate GF/DF/SF serving utensils</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Labels / painter's tape / Sharpie</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Foil pans</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Zip bags</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Coolers</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Instant Pots</span></label>
+        </div>
+      </div>
+
+      <div class="list-section">
+        <div class="list-section-title rust-title">🏆 Outdoor / Games</div>
+        <div class="list-grid">
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Bags (cornhole)</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Ladder golf</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Washer toss</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Scorepad + Sharpie</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Outdoor chairs</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Bug spray</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Sunscreen</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Bluetooth speaker</span></label>
+        </div>
+      </div>
+
+      <div class="list-section">
+        <div class="list-section-title rust-title">👕 Clothing & Personal</div>
+        <div class="list-grid">
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Casual outdoor clothes (4 days)</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Swimsuit + towels</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Dry shirts for boating day</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Comfortable shoes + sandals</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Light jacket / layers (evenings)</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Rain jacket (just in case)</span></label>
+        </div>
+      </div>
+
+      <div class="list-section">
+        <div class="list-section-title rust-title">💊 Essentials</div>
+        <div class="list-grid">
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Medications</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Phone chargers</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>First aid kit</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Allergy meds</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Extra sunscreen</span></label>
+          <label class="list-item rust-check" onclick="toggleCheck(event,this)"><input type="checkbox"><span>Extra bug spray</span></label>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>TVAROH FAMILY &nbsp;·&nbsp; MEMORIAL DAY 2025 &nbsp;·&nbsp; WILD TIMBER LODGE &nbsp;·&nbsp; OXFORD, WI</footer>
+
+<script>
+  // Tab switching
+  function switchTab(id, btn) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    btn.classList.add('active');
+    window.scrollTo({ top: document.querySelector('.tabs-container').offsetTop - 8, behavior: 'smooth' });
+  }
+
+  // Block toggles
+  function toggleBlock(btn) {
+    btn.classList.toggle('open');
+    btn.nextElementSibling.classList.toggle('open');
+  }
+
+  // AnnaLee notes
+  function toggleAnnalee(btn) {
+    btn.classList.toggle('open');
+    btn.classList.toggle('collapsed');
+    btn.nextElementSibling.classList.toggle('open');
+  }
+
+  // Principles
+  function togglePrinciples(btn) {
+    btn.classList.toggle('open');
+    document.getElementById('principles-panel').classList.toggle('open');
+  }
+
+  // Checkboxes
+  function toggleCheck(e, label) {
+    if (e.target.tagName === 'INPUT') {
+      setTimeout(() => {
+        label.classList.toggle('checked', label.querySelector('input').checked);
+      }, 0);
+    } else {
+      const cb = label.querySelector('input');
+      cb.checked = !cb.checked;
+      label.classList.toggle('checked', cb.checked);
+    }
+  }
+
+  // Gallery
+  let galleryIdx = 0;
+  const galleryImgs = document.querySelectorAll('#gallery img');
+  const dotsContainer = document.getElementById('galleryDots');
+
+  // Build dots
+  galleryImgs.forEach((_, i) => {
+    const dot = document.createElement('button');
+    dot.className = 'gallery-dot' + (i === 0 ? ' active' : '');
+    dot.setAttribute('aria-label', 'Photo ' + (i+1));
+    dot.onclick = () => goToGallery(i);
+    dotsContainer.appendChild(dot);
+  });
+
+  function goToGallery(idx) {
+    galleryImgs[galleryIdx].classList.remove('active');
+    dotsContainer.children[galleryIdx].classList.remove('active');
+    galleryIdx = (idx + galleryImgs.length) % galleryImgs.length;
+    galleryImgs[galleryIdx].classList.add('active');
+    dotsContainer.children[galleryIdx].classList.add('active');
+  }
+
+  function moveGallery(dir) { goToGallery(galleryIdx + dir); }
+
+  // Auto-advance gallery
+  setInterval(() => moveGallery(1), 4000);
+
+  // Touch swipe on gallery
+  let touchStartX = 0;
+  const galleryEl = document.getElementById('gallery');
+  galleryEl.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+  galleryEl.addEventListener('touchend', e => {
+    const diff = touchStartX - e.changedTouches[0].clientX;
+    if (Math.abs(diff) > 40) moveGallery(diff > 0 ? 1 : -1);
+  }, { passive: true });
+</script>
+</body>
+</html>
